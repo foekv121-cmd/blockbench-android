@@ -11,6 +11,8 @@ Licensed under GPL-3.0-or-later (see LICENSE.MD). If you share the APK, share th
 - `capacitor.config.json`, `scripts/prepare_android.js`, `.github/workflows/android.yml`: APK build
 - Removed the upstream type publishing and stale issue workflows
 
+Also changed: `css/mobile.css`, `index.html`, `js/interface/panels.ts` (larger, labelled phone controls).
+
 ## Get the APK
 Push to GitHub, open the Actions tab, run or open "Build Android APK", and download the `blockbench-android` artifact.
 

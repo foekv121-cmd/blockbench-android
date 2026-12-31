@@ -1419,9 +1419,11 @@ export function setupMobilePanelSelector() {
 			<div id="panel_selector_bar">
 				<div class="panel_selector" :class="{selected: selected == null}" @click="select(null)">
 					<div class="icon_wrapper"><i class="material-icons icon">3d_rotation</i></div>
+					<div class="panel_selector_label">View</div>
 				</div>
 				<div class="panel_selector" :class="{selected: selected == panel.id}" v-for="panel in panels()" v-if="Condition(panel.condition)" @click="select(panel)">
 					<div class="icon_wrapper" v-html="getIconNode(panel.icon).outerHTML"></div>
+					<div class="panel_selector_label">{{ panel.id == 'outliner' ? 'Parts' : panel.name }}</div>
 					<div class="panel_selector_color_preview" v-if="panel.id == 'color'" :style="{backgroundColor: getMainColor()}"></div>
 				</div>
 				<div id="mobile_keyboard_menu" @click="openKeyboardMenu()" ref="mobile_keyboard_menu" :class="{enabled: modifiers.ctrl || modifiers.shift || modifiers.alt}">

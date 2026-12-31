@@ -1,0 +1,29 @@
+/* Added 2026-12-31 (unofficial Android build): larger, labelled controls on phones */
+body.is_mobile { --menu-bar-height: 48px; }
+body.is_mobile header .tool { width: 50px; }
+body.is_mobile header .tool > .icon { margin-top: 11px; }
+
+/* Bottom bar with labels */
+body.is_mobile #work_screen { grid-template-rows: auto minmax(200px, 5000px) var(--status-bar-height) 62px; }
+body.is_mobile.is_landscape #work_screen { grid-template-rows: auto minmax(200px, 5000px) var(--status-bar-height); grid-template-columns: auto 68px; }
+body.is_mobile.is_landscape.mobile_sidebar_left #work_screen { grid-template-columns: 68px auto; }
+body.is_mobile #panel_selector_bar { padding: 4px; gap: 4px; }
+body.is_mobile #panel_selector_bar .panel_selector { display: flex; flex-direction: column; align-items: center; justify-content: center; height: auto; flex: 1 1 0; min-width: 0; border-radius: 12px; }
+body.is_mobile #panel_selector_bar .panel_selector .icon_wrapper { margin: 0; }
+body.is_mobile #panel_selector_bar .panel_selector.selected { background: var(--color-accent); color: var(--color-accent_text); }
+body.is_mobile .panel_selector_label { font-size: 11px; line-height: 14px; max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+body.is_mobile #panel_selector_bar .panel_selector_color_preview { top: 2px; bottom: auto; }
+
+/* Tool strip on the right */
+body.is_mobile .toolbar_wrapper.narrow.tools .toolbar { background: var(--color-ui); border-radius: 14px 0 0 14px; padding: 4px; }
+body.is_mobile .toolbar_wrapper.narrow.tools .tool:not(.toolbar_menu) { width: 46px; height: 46px; margin: 2px 0; border-radius: 10px; padding-top: 7px; }
+
+/* Menus: taller rows, no keyboard shortcuts */
+body.is_mobile .contextMenu { border-radius: 12px; }
+body.is_mobile .contextMenu li { height: 40px; align-items: center; }
+body.is_mobile .contextMenu .keybinding_label { display: none; }
+
+/* Lists and dialogs */
+body.is_mobile .outliner_object { min-height: 36px; align-items: center; }
+body.is_mobile dialog button { min-height: 42px; border-radius: 8px; }
+body.is_mobile #start_screen li { padding-top: 6px; padding-bottom: 6px; }
