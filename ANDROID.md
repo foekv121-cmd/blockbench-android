@@ -6,6 +6,7 @@ Licensed under GPL-3.0-or-later (see LICENSE.MD). If you share the APK, share th
 
 ## Changes from upstream (2026-12-31)
 - `js/android_save.ts`, `js/file_system.ts`: saving and file picking work inside an Android WebView
+- `js/api.ts`: the Android app starts in the phone layout, clear of the system bars
 - `capacitor.config.json`, `scripts/prepare_android.js`, `.github/workflows/android.yml`: APK build
 - Removed the upstream type publishing and stale issue workflows
 

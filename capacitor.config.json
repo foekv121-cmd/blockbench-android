@@ -1,5 +1,8 @@
 {
   "appId": "org.unofficial.blockbench",
   "appName": "Blockbench Unofficial",
-  "webDir": "www"
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "auto"
+  }
 }

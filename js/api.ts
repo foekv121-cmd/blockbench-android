@@ -19,7 +19,7 @@ export const LastVersion = localStorage.getItem('last_version') || localStorage.
 export const Blockbench = {
 	//...previous_data,
 	isWeb: !isApp,
-	isMobile: (window.innerWidth <= 960 || window.innerHeight <= 500) && 'ontouchend' in document,
+	isMobile: !!(window as any).Capacitor?.isNativePlatform() || ((window.innerWidth <= 960 || window.innerHeight <= 500) && 'ontouchend' in document),
 	isLandscape: window.innerWidth > window.innerHeight,
 	isTouch: 'ontouchend' in document,
 	get isPWA() {
