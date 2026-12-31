@@ -209,6 +209,32 @@ export function setupInterface() {
 		);
 	}
 
+	if (Blockbench.isMobile) {
+		// Added 2026-12-31: visible button for adding parts on phones
+		let button = document.createElement('div');
+		button.id = 'mobile_add_button';
+		button.textContent = '+';
+		button.addEventListener('click', () => {
+			if (!Project || !Modes.edit) {
+				Blockbench.showQuickMessage('Open a model in Edit mode first', 2000);
+				return;
+			}
+			new Menu([
+				'add_cube',
+				'add_mesh',
+				'add_group',
+				{
+					id: 'shapes_help',
+					name: 'Circles and other shapes?',
+					icon: 'help',
+					condition: () => !Format.meshes,
+					click: () => Blockbench.showQuickMessage('Use File > New > Generic Model, then tap + and Add Mesh', 5000)
+				}
+			]).open(button);
+		});
+		document.getElementById('preview').append(button);
+	}
+
 	//Tooltip Fix
 	$(document).on('mouseenter', '.tool', function() {
 		var tooltip = $(this).find('div.tooltip')

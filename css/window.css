@@ -1372,3 +1372,18 @@
 	}
 }
 
+
+	#mobile_add_button {
+		position: absolute;
+		left: 12px;
+		bottom: 12px;
+		z-index: 3;
+		width: 56px;
+		height: 56px;
+		border-radius: 50%;
+		background: var(--color-accent);
+		color: var(--color-accent_text);
+		font-size: 36px;
+		line-height: 52px;
+		text-align: center;
+	}
